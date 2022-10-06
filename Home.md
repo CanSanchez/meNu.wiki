@@ -14,6 +14,11 @@ Figma Links:
 
 CURRENT STATUS - Finishing Lofi Prototype and developing components
 
+Technology used:
+* Expo
+* React
+* UI Kitten
+
 Consultation #3 Focus: 
 * Test core functionalities
 * Start building components: inputs, switches, navbar, card, forms (diff variations), calendar
