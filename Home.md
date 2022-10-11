@@ -6,6 +6,8 @@ meNu (Me and You) is an app primarily for single parents to find balance in thei
 
 [Team Charter Link](https://docs.google.com/document/d/1IqESHP8jnSCkSfMnr9cAJgPt7d1J1C6F/edit)
 
+[Trello Project Board Link](https://trello.com/b/h50ZHkzp/menu)
+
 Figma Links:
 
 [Figma Team Project Overview](https://www.figma.com/files/project/68330250/Team-project?fuid=1024781573116371491)
