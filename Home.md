@@ -1,4 +1,6 @@
-Welcome to the meNu wiki!
+# Welcome to the meNu wiki!
+
+## CURRENT STATUS - Finishing Lofi Prototype and developing components
 
 meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
 
@@ -19,8 +21,6 @@ Figma Links:
 [Figjam Research](https://www.figma.com/file/DYPNnP5E1ZqWQoSa9Pp4cf/MEnU-research)
 
 [Logo Drafts](https://www.figma.com/file/O7n8k4JOGyEdOexCLTqvhA/MEnU?node-id=219%3A2)
-
-CURRENT STATUS - Finishing Lofi Prototype and developing components
 
 Technology used:
 * Expo
