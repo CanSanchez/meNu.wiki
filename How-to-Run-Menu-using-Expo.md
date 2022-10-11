@@ -21,5 +21,5 @@ Make sure you are in root folder "menu"
 5.1 Using Xcode Simulator 
 press `i`
 
-4.2 Using your smartphone
+5.2 Using your smartphone
 scan the qr code
