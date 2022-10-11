@@ -27,15 +27,15 @@ Technology used:
 * React
 * UI Kitten
 
+Week 5:
+- Done with logo draft
+- Done with lofi prototype
+- Done with styleguide
+
 Consultation #3 Focus: 
 * Test core functionalities
 * Start building components: inputs, switches, navbar, card, forms (diff variations), calendar
 * Test components and put on main page
-
-Week 5:
-Done with logo draft
-Done with lofi prototype
-Done with styleguide
 
 Week 4:
 - Done with rapid prototype
