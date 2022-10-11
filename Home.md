@@ -2,6 +2,10 @@ Welcome to the meNu wiki!
 
 meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
 
+[Communication template link](https://docs.google.com/spreadsheets/d/1i_58lKkdd1mIXxYW77RNnheVmUGOBV15MY-JhAB0IG0/edit#gid=0)
+
+[Team Charter Link](https://docs.google.com/document/d/1IqESHP8jnSCkSfMnr9cAJgPt7d1J1C6F/edit)
+
 Figma Links:
 
 [Figma Team Project Overview](https://www.figma.com/files/project/68330250/Team-project?fuid=1024781573116371491)
