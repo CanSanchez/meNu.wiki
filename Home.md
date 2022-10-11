@@ -1,6 +1,6 @@
 # Welcome to the meNu wiki!
 
-## CURRENT STATUS - Finishing Lofi Prototype and developing components
+## CURRENT STATUS - Finishing Hifi Prototype and developing components
 
 meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
 
