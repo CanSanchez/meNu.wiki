@@ -31,6 +31,7 @@ Week 5:
 - Done with logo draft
 - Done with lofi prototype
 - Done with styleguide
+- Developed calendar, navbar, input forms
 
 Consultation #3 Focus: 
 * Test core functionalities
