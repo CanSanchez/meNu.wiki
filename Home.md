@@ -30,7 +30,7 @@ Technology used:
 Consultation #4 Focus: 
 * Make sure repo is starting for everyone
 * Designer and Developer needs to communicate if design is feasible like activity card gallery can just be one card with left and right button to show the next card
-* 
+* Code more components
 
 Week 5:
 - Done with logo draft
