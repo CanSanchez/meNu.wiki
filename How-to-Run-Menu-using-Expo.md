@@ -11,3 +11,9 @@ Make sure you are in root folder "menu"
 3. Navigate to root folder "menu" on terminal and run via
 
 `npm start` or `expo start`
+
+4.1 Using Xcode Simulator 
+press `i`
+
+4.2 Using your smartphone
+scan the qr code
