@@ -5,7 +5,7 @@ PLEASE DO NOT WORK IN MASTER WHEN CREATING COMPONENTS, PAGES ETC, CREATE A BRANC
 ### Naming convention
 
 -Folder/item
--Use PascalCase or camelCase
+-Use PascalCase or camelCase (NO spaces between words)
 
 ex.
 `Components/NavBar`
