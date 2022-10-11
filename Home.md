@@ -18,6 +18,8 @@ Figma Links:
 
 [Figjam Research](https://www.figma.com/file/DYPNnP5E1ZqWQoSa9Pp4cf/MEnU-research)
 
+[Logo Drafts](https://www.figma.com/file/O7n8k4JOGyEdOexCLTqvhA/MEnU?node-id=219%3A2)
+
 CURRENT STATUS - Finishing Lofi Prototype and developing components
 
 Technology used:
@@ -29,6 +31,11 @@ Consultation #3 Focus:
 * Test core functionalities
 * Start building components: inputs, switches, navbar, card, forms (diff variations), calendar
 * Test components and put on main page
+
+Week 5:
+Done with logo draft
+Done with lofi prototype
+Done with styleguide
 
 Week 4:
 - Done with rapid prototype
