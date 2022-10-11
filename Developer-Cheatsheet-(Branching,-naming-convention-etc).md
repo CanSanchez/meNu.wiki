@@ -3,6 +3,7 @@
 PLEASE DO NOT work in master when creating components, pages tc, instead CREATE A BRANCH
 
 ALWAYS fetch and pull
+
 `git fetch` `git pull origin master`
 
 ### Naming convention
