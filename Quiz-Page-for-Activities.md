@@ -1,0 +1,1 @@
+Scrap the quiz page and directly route to activities page instead.
