@@ -37,7 +37,6 @@ Week 6:
 - Done with lofi usability testing
 - Done with usability testing result analysis
 - Working on hifi
-- 
 
 
 Week 5:
