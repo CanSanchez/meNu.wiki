@@ -27,6 +27,9 @@ Technology used:
 * React
 * UI Kitten
 
+Consultation #5 Focus: 
+* Make sure workflow is working, all buttons must route to a page that it needs to route to.
+
 Consultation #4 Focus: 
 * Make sure repo is starting for everyone
 * Designer and Developer needs to communicate if design is feasible like activity card gallery can just be one card with left and right button to show the next card
