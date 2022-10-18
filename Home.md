@@ -32,6 +32,14 @@ Consultation #4 Focus:
 * Designer and Developer needs to communicate if design is feasible like activity card gallery can just be one card with left and right button to show the next card
 * Code more components
 
+Week 6:
+- Confirm Logo
+- Done with lofi usability testing
+- Done with usability testing result analysis
+- Working on hifi
+- 
+
+
 Week 5:
 - Done with logo draft
 - Done with lofi prototype
