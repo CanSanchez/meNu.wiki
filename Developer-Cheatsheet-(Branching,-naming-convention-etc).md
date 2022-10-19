@@ -11,6 +11,12 @@ ALWAYS fetch and pull
 -Folder/item
 -Use PascalCase or camelCase (NO spaces between words)
 
-ex.
+ex. for branch
 `Components/NavBar`
+
+ex. for components
+`NavBar`
+
+ex. for pages (smallcaps, pagename + component.js
+`home.component.js`
 
