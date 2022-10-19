@@ -20,3 +20,10 @@ ex. for components
 ex. for pages (smallcaps, pagename + component.js
 `home.component.js`
 
+### Commit convention
+-verb + item
+
+ex.
+`Added navbar`
+
+### In case of conflict please leave a pull request and we will review and resolve (DO NOT FORCE MERGE)
