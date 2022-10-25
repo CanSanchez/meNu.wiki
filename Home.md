@@ -5,6 +5,11 @@ Primary Logo
 
 meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
 
+## Screenshot
+
+![Screenshot of homepage, activities and calendar page](https://github.com/CanSanchez/meNu/blob/master/assets/logo/screenshot.png?raw=true)
+
+
 ## CURRENT STATUS - Finishing Hifi Prototype and developing components
 
 [Communication template link](https://docs.google.com/spreadsheets/d/1i_58lKkdd1mIXxYW77RNnheVmUGOBV15MY-JhAB0IG0/edit#gid=0)
