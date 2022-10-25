@@ -33,7 +33,12 @@ Technology used:
 * React
 * UI Kitten
 
-Consultation #5 Focus: 
+After Midterm Focus: 
+* Update of timeline
+* Functionalities, Build data sets, microinteractions, Specific functionalities
+* Designer brush up on: Styling css, animation
+
+Midterm Focus: 
 * Make sure workflow is working, all buttons must route to a page that it needs to route to.
 
 Consultation #4 Focus: 
