@@ -1,9 +1,9 @@
-# Welcome to the meNu wiki!
+# Welcome to the MEnU wiki!
 ![MeNu Logo](https://github.com/CanSanchez/meNu/blob/master/assets/logo/logoprimary.png)
 
 Primary Logo
 
-meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
+MEnU (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
 
 ## Screenshot
 
