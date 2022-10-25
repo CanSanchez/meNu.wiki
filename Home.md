@@ -14,7 +14,13 @@ Figma Links:
 
 [Figma Team Project Overview](https://www.figma.com/files/project/68330250/Team-project?fuid=1024781573116371491)
 
+[Figma Team Project Initial Design vs Current Design](https://www.figma.com/file/YZIfaoaR4V2cSOOFlM2b1s/MeNu-Design?node-id=2804%3A5658)
+
 [Figma Lofi](https://www.figma.com/file/YZIfaoaR4V2cSOOFlM2b1s/MeNu-Design)
+
+[Figma Hifi #1](https://www.figma.com/file/YZIfaoaR4V2cSOOFlM2b1s/MeNu-Design?node-id=2575%3A2441)
+
+[Figma Hifi #2](https://www.figma.com/file/YZIfaoaR4V2cSOOFlM2b1s/MeNu-Design?node-id=2350%3A2281)
 
 [Figma Timeline](https://www.figma.com/file/yHUNjBSw6XTbldvrLce1Hp/meNu---Project-Timeline?node-id=0%3A1)
 
