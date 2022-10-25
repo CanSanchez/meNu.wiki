@@ -1,8 +1,9 @@
 # Welcome to the meNu wiki!
 ![MeNu Logo](https://github.com/CanSanchez/meNu/blob/master/assets/logo/logoprimary.png)
-## CURRENT STATUS - Finishing Hifi Prototype and developing components
 
 meNu (Me and You) is an app primarily for single parents to find balance in their lives through meditation and bonding activities for their kids.
+
+## CURRENT STATUS - Finishing Hifi Prototype and developing components
 
 [Communication template link](https://docs.google.com/spreadsheets/d/1i_58lKkdd1mIXxYW77RNnheVmUGOBV15MY-JhAB0IG0/edit#gid=0)
 
