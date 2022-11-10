@@ -18,7 +18,7 @@ Make sure you are in root folder "menu"
 
 Make sure you are in root folder "menu"
 
-`npm add styled-components` or `yarn add styled-components`
+`npm add styled-components`
 
 5. Install react-native-safe-area-context
 
